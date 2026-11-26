@@ -15,7 +15,7 @@ def solution(queue1, queue2):
     half = total // 2
     
     answer = 0
-    while answer <= N * 4:
+    while answer <= N * 3:
 
         if sum1 == sum2:
             return answer
